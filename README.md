@@ -1248,7 +1248,7 @@ Weaknesses:
 
 ### Popularity History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=philippemerle/KubeDiagrams,benc-uk/kubeview,steveteuber/kubectl-graph,nevalla/lens-resource-map-extension,mkimuram/k8sviz,trois-six/k8s-diagrams,grucloud/grucloud,sommerit/k8s-to-mermaid,kocierik/k8s-to-diagram,SocialGouv/react-k8s-viewer,jimmymills/k8s-diagram-previewer,imjoseangel/k8s-diagrams,kahowell/kube-diagram,sunny10031982/kube-diagrams,NickSchleicher/k8d,MrSir/k8s_diagram,nevidanniu/k8s-to-drawio,Pitchouneee/koomos,B0nam/kubedraw&type=Date)](https://www.star-history.com/#philippemerle/KubeDiagrams&benc-uk/kubeview&steveteuber/kubectl-graph&nevalla/lens-resource-map-extension&mkimuram/k8sviz&trois-six/k8s-diagrams&grucloud/grucloud&sommerit/k8s-to-mermaid&kocierik/k8s-to-diagram&SocialGouv/react-k8s-viewer&jimmymills/k8s-diagram-previewer&imjoseangel/k8s-diagrams&kahowell/kube-diagram&sunny10031982/kube-diagrams&NickSchleicher/k8d&MrSir/k8s_diagram&nevidanniu/k8s-to-drawio&Pitchouneee/koomos&B0nam/kubedraw&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=philippemerle/KubeDiagrams,benc-uk/kubeview,steveteuber/kubectl-graph,nevalla/lens-resource-map-extension,mkimuram/k8sviz,trois-six/k8s-diagrams,grucloud/grucloud,sommerit/k8s-to-mermaid,kocierik/k8s-to-diagram,SocialGouv/react-k8s-viewer,jimmymills/k8s-diagram-previewer,imjoseangel/k8s-diagrams,kahowell/kube-diagram,sunny10031982/kube-diagrams,NickSchleicher/k8d,MrSir/k8s_diagram,nevidanniu/k8s-to-drawio,Pitchouneee/koomos,B0nam/kubedraw&type=Date)](https://star-history.dera.page/#philippemerle/KubeDiagrams&benc-uk/kubeview&steveteuber/kubectl-graph&nevalla/lens-resource-map-extension&mkimuram/k8sviz&trois-six/k8s-diagrams&grucloud/grucloud&sommerit/k8s-to-mermaid&kocierik/k8s-to-diagram&SocialGouv/react-k8s-viewer&jimmymills/k8s-diagram-previewer&imjoseangel/k8s-diagrams&kahowell/kube-diagram&sunny10031982/kube-diagrams&NickSchleicher/k8d&MrSir/k8s_diagram&nevidanniu/k8s-to-drawio&Pitchouneee/koomos&B0nam/kubedraw&type=Date)
 
 ### Activity Timeline
 
@@ -1292,4 +1292,4 @@ Weaknesses:
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=philippemerle/Awesome-Kubernetes-Architecture-Diagrams&type=Date)](https://www.star-history.com/#philippemerle/Awesome-Kubernetes-Architecture-Diagrams&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=philippemerle/Awesome-Kubernetes-Architecture-Diagrams&type=Date)](https://star-history.dera.page/#philippemerle/Awesome-Kubernetes-Architecture-Diagrams&type=Date)
