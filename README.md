@@ -95,6 +95,12 @@
   * Resource clustering based on namespaces, labels, and annotations
   * Output formats: PNG, JPG, GIF, TIFF, SVG, PDF, DOT, draw.io, Mermaid, and D2
 
+* **K8Studio (CloudMaps)**: [https://k8studio.io/features/cloudmaps/](https://k8studio.io/features/cloudmaps/)
+  * Commercial desktop IDE with a beta interactive map of Kubernetes namespaces, workloads, services, storage and object relationships from live K8s API data.
+  * Usage mode: Desktop GUI
+  * Input formats: K8s API (live cluster state)
+  * Output: Interactive in-app topology map
+
 * **KubeView**: [https://github.com/benc-uk/kubeview](https://github.com/benc-uk/kubeview)
   * Kubernetes cluster visualiser and graphical explorer
   * ![License]( https://img.shields.io/github/license/benc-uk/kubeview)
